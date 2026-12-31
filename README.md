@@ -21,4 +21,4 @@ Deine Pläne bleiben bei dir. Das Programm schickt nichts weg.
 - Für Tragwerk, Brandschutz und Elektroinstallation frag immer Fachleute. Welche Wand trägt, weiß das Programm nicht.
 - Die Vorschriften sind für Österreich am besten belegt. Für andere Länder frag bei der Behörde nach.
 
-Stand: Version 6.2, 31.12.2026
+Stand: Version 6.3, 31.12.2026
